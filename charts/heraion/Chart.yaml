@@ -13,7 +13,7 @@ sources:
 dependencies:
   # Optional LLM gateway in front of any provider.
   - name: litellm
-    version: "1.108.0"
+    version: 1.114.0-dev.2
     repository: oci://ghcr.io/berriai/litellm/chart
     condition: litellm.enabled
   # Optional Grafana MCP server, enabled with mcpServers.grafana.enabled.
