@@ -1,9 +1,9 @@
 dependencies:
 - name: litellm
   repository: oci://ghcr.io/berriai/litellm/chart
-  version: 1.108.0
+  version: 1.114.0-dev.2
 - name: grafana-mcp
   repository: oci://ghcr.io/grafana-community/helm-charts
   version: 0.35.0
-digest: sha256:1437c8ca1272ef011123ab39d2d527cec4041ece5476425cc282cc966462d03d
-generated: "2026-11-20T14:51:12.671190072Z"
+digest: sha256:c449248013941738c6c598d8133de9ee189a2a699c686b5d01cc5d0c3bb12d4f
+generated: "2026-12-11T23:13:56.704508158Z"
